@@ -41,7 +41,7 @@ Recibe los pedidos del ERP de un cliente (por cola) y del portal B2B de la empre
 
 **App de PDAs para el SGA** — C# · Xamarin.Forms · SQL Server · *en producción*
 
-La usan los operarios en las PDAs para las salidas de mercancía: stock, ubicaciones, etiquetas y tracking. La hice yo solo en C# y Xamarin.Forms, sobre SQL Server. Empecé a desarrollarla en mis ratos entre 2022 y 2024, durante mi etapa de colaboración técnica externa.
+La usan los operarios en las PDAs para las salidas de mercancía: stock, ubicaciones, etiquetas y tracking. La hice yo solo en C# y Xamarin.Forms, sobre SQL Server.
 
 **Implantación de Odoo 18** — Python · Odoo 18 · XML · *desde enero de 2026, en curso*
 
