@@ -2,7 +2,9 @@
 
 **Desarrollador de sistemas de gestión y logística** · VBA · SQL Server · C# · PHP · Python · Odoo — Mollet del Vallès (Barcelona)
 
-Llevo más de 15 años desarrollando. Empecé casi por necesidad: hacía falta una herramienta para ubicar los productos del almacén y acabé haciéndola yo en Access. Hoy soy el responsable de IT de la empresa y el único perfil técnico: desarrollo, sistemas, redes y soporte a compañeros y clientes.
+Llevo más de 15 años desarrollando. Empecé casi por necesidad: hacía falta una herramienta para ubicar los productos del almacén y acabé haciéndola yo en Access. Hoy soy el único perfil técnico de la empresa: desarrollo, sistemas, redes y soporte a compañeros y clientes.
+
+Entre 2022 y 2024 trabajé como capataz en una empresa de transporte terrestre, sin dejar la colaboración técnica externa con Flash & Iris; de ahí me quedó el conocimiento del transporte. Desde 2024 estoy de nuevo en plantilla y, desde mayo de 2025, como técnico de sistemas y desarrollo.
 
 Mi base es Access/VBA y SQL Server, y sobre ella he construido APIs, servicios en C#, aplicaciones para PDAs, integraciones con Hacienda (VeriFactu) y la implantación de Odoo 18. Trabajo con asistentes de IA para escribir código más rápido; el diseño, la revisión y la validación de todo lo que llega a producción son míos.
 
@@ -41,19 +43,19 @@ Recibe los pedidos del ERP de un cliente (por cola) y del portal B2B de la empre
 
 **App de PDAs para el SGA** — C# · Xamarin.Forms · SQL Server · *en producción*
 
-La usan los operarios en las PDAs para las salidas de mercancía: stock, ubicaciones, etiquetas y tracking. La hice yo solo, partiendo de cero con C# y Xamarin.Forms tras años en Access y VBA.
+La usan los operarios en las PDAs para las salidas de mercancía: stock, ubicaciones, etiquetas y tracking. La hice yo solo en C# y Xamarin.Forms, sobre SQL Server. Empecé a desarrollarla en mis ratos entre 2022 y 2024, durante mi etapa de colaboración técnica externa.
 
-**Implantación de Odoo 18** — Python · Odoo 18 · XML · *desde enero de 2026, ahora en pausa*
+**Implantación de Odoo 18** — Python · Odoo 18 · XML · *desde enero de 2026, en curso*
 
-Empecé como responsable interno y enlace con el proveedor externo; después la empresa decidió desarrollar internamente y me tocó a mí, aprendiendo sobre la marcha. He personalizado contactos y productos con herencia de modelos y vistas. En pausa hasta terminar VeriFactu.
+La implantación la empezó un agente externo; cuando esa relación terminó, la empresa decidió seguir con desarrollo propio y me tocó a mí, aprendiendo sobre la marcha. He personalizado contactos y productos con herencia de modelos y vistas. Hoy trabajo en paralelo con el proveedor actual del cloud de Odoo, que configura la parte fiscal y migra la contabilidad desde Sage, y con la gestoría, que marca los criterios fiscales.
 
 **Mantenimiento y migración de sistemas heredados** — Access 97 · VBA · SQL Server · PHP · *en curso*
 
 Mantengo código que no escribí yo. El SIF del anterior desarrollador, en Access 97: lo he leído y lo estoy pasando a Access actual con SQL Server (tablas espejo de las que tira VeriFactu), sin ampliarlo. Y el portal B2B, en PHP 5.6, con una versión nueva en PHP 8 mejor estructurada.
 
-**SGA (sistema de gestión de almacén) a medida y orquestación** — Access/VBA · SQL Server · Python · *desde 2007*
+**SGA (sistema de gestión de almacén) a medida y orquestación** — Access/VBA · SQL Server · Python · *más de 15 años en producción*
 
-Nació en 2007 para ubicar productos y hoy es el motor logístico de la empresa: stock, ubicaciones, validación de pedidos, integración con un portal B2B (ODBC y MySQL) y cálculo de los costes que se facturan de los pedidos de la API. Desde 2025 importa pedidos por OCR para el departamento de transporte, con scripts en Python lanzados por cmd. Ahora valido un motor nuevo de tarifas de transporte que también genera las líneas de facturación; va en paralelo a VeriFactu y resuelve los suplidos, entre otros casos.
+Nació para ubicar productos y hoy es el motor logístico de la empresa: etiquetas con matrícula para ubicar, verificación de pedidos por EAN, matrículas y cantidades de bultos, asignación a transportes, stock, integración con un portal B2B (ODBC y MySQL) y cálculo de los costes que se facturan de los pedidos de la API. Desde 2025 importa pedidos por OCR para el departamento de transporte, con scripts en Python lanzados por cmd. Ahora valido un motor nuevo de tarifas de transporte que también genera las líneas de facturación; va en paralelo a VeriFactu y resuelve los suplidos, entre otros casos.
 
 **[ERP de suministros informáticos](https://github.com/Dperez0209/erp-suministros-flask)** — Python · Flask · SQLAlchemy · MySQL · *código en preparación*
 
@@ -73,7 +75,12 @@ Proyecto personal de formación en Python: una aplicación web para gestionar pr
 ### Formación
 
 - Programación en Python · Tokio School (2026)
-- Cisco Networking Academy · Essentials 1
+- Cisco Networking Academy · Python Essentials 1
+- Grado inferior de Electrónica Industrial · I.E.S. Estela Ibérica (1992)
+
+### Idiomas
+
+- Castellano y catalán: nativos · Inglés: nivel medio
 
 ---
 
