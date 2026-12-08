@@ -4,8 +4,6 @@
 
 Llevo más de 15 años desarrollando. Empecé casi por necesidad: hacía falta una herramienta para ubicar los productos del almacén y acabé haciéndola yo en Access. Hoy soy el único perfil técnico de la empresa: desarrollo, sistemas, redes y soporte a compañeros y clientes.
 
-Entre 2022 y 2024 trabajé como capataz en una empresa de transporte terrestre, sin dejar la colaboración técnica externa con Flash & Iris; de ahí me quedó el conocimiento del transporte. Desde 2024 estoy de nuevo en plantilla y, desde mayo de 2025, como técnico de sistemas y desarrollo.
-
 Mi base es Access/VBA y SQL Server, y sobre ella he construido APIs, servicios en C#, aplicaciones para PDAs, integraciones con Hacienda (VeriFactu) y la implantación de Odoo 18. Trabajo con asistentes de IA para escribir código más rápido; el diseño, la revisión y la validación de todo lo que llega a producción son míos.
 
 Estoy abierto a nuevas oportunidades en desarrollo y consultoría técnica (ERP, integraciones, Odoo), en la zona de Barcelona o en remoto.
