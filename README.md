@@ -18,7 +18,7 @@ Con VeriFactu, las facturas tienen que llegar a Hacienda, y las nuestras salen d
 
 **Integración de expediciones con la central de transporte** — C# · .NET · multihilo · *en producción*
 
-Una aplicación de escritorio conectada al web service de la red de transporte. Permite grabar expediciones a mano, arrastrando y soltando o con una importación automática cada cierto tiempo, en directo o en diferido, y también eliminarlas, reetiquetarlas y seguir su trazabilidad. Está hecha por capas, es multihilo y tiene su propio sistema de actualizaciones. Funciona desde marzo de 2026 en dos equipos de la empresa y en dos clientes (cinco puestos en total), y tengo dos clientes más confirmados.
+Una aplicación de escritorio conectada al web service de la red de transporte. Las expediciones entran por tres vías: a mano, con drag and drop de ficheros o con una importación automática por temporizador que se ejecuta cada cierto tiempo, en directo o en diferido. Para leer cada fichero, la aplicación usa filtros configurables: filtros de mapeo que definen qué dato del fichero corresponde a cada campo de la expedición, tanto en el drag and drop como en el temporizador. Se cargan y se modifican por la UI, así que la aplicación se adapta según la necesidad. También permite eliminar y reetiquetar expediciones y seguir su trazabilidad. Está hecha por capas, es multihilo y se actualiza sola con su propio sistema de actualizaciones automáticas, para que todos los puestos estén en la última versión. Funciona desde marzo de 2026 en cuatro equipos de la empresa y en seis puestos de distintos clientes, y el número sigue creciendo.
 
 **API de integración de pedidos** — PHP · SQL Server · MySQL · Firebase · *en producción*
 
@@ -59,12 +59,9 @@ Proyecto personal de formación en Python: una aplicación web para gestionar pr
 
 - Programación en Python · Tokio School (2026)
 - Cisco Networking Academy · Essentials 1
-- En preparación: PCEP y PCAP · Python Institute
 
 ---
 
 ### Contacto
 
 Si crees que puedo encajar en tu equipo, escríbeme a [pereznavarrodaniel@gmail.com](mailto:pereznavarrodaniel@gmail.com). También tienes mi web en [dperez0209.github.io](https://dperez0209.github.io).
-
-
