@@ -59,6 +59,7 @@ Proyecto personal de formación en Python: una aplicación web para gestionar pr
 
 - Programación en Python · Tokio School (2026)
 - Cisco Networking Academy · Essentials 1
+- En preparación: PCEP y PCAP · Python Institute
 
 ---
 
@@ -66,6 +67,4 @@ Proyecto personal de formación en Python: una aplicación web para gestionar pr
 
 Si crees que puedo encajar en tu equipo, escríbeme a [pereznavarrodaniel@gmail.com](mailto:pereznavarrodaniel@gmail.com). También tienes mi web en [dperez0209.github.io](https://dperez0209.github.io).
 
-### Contacto
 
-Si crees que puedo encajar en tu equipo, escríbeme a [pereznavarrodaniel@gmail.com](mailto:pereznavarrodaniel@gmail.com). También tienes mi web en [dperez0209.github.io](https://dperez0209.github.io).
